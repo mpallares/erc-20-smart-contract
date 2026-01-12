@@ -1,0 +1,36 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Environment variables (IMPORTANT: Never commit!)
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+lcov.info
+
+# Temporary files
+*.tmp
+
+# Docs (optional)
+docs/
